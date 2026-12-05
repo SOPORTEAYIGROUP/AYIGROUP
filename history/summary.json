@@ -13,7 +13,7 @@
     "time": 1260,
     "timeDay": 1359,
     "timeWeek": 1175,
-    "timeMonth": 1166,
+    "timeMonth": 1162,
     "timeYear": 1150,
     "dailyMinutesDown": {
       "2026-01-05": 26,
@@ -59,8 +59,8 @@
     "time": 1006,
     "timeDay": 980,
     "timeWeek": 1129,
-    "timeMonth": 1172,
-    "timeYear": 1038,
+    "timeMonth": 1165,
+    "timeYear": 1039,
     "dailyMinutesDown": {
       "2026-01-07": 759,
       "2026-10-11": 533,
@@ -72,21 +72,20 @@
     "url": "https://gitlab.ayi-asociados.com/",
     "icon": "https://icons.duckduckgo.com/ip3/gitlab.ayi-asociados.com.ico",
     "slug": "gitlab-ayigroup",
-    "status": "up",
-    "uptime": "94.73%",
-    "uptimeDay": "82.02%",
-    "uptimeWeek": "49.45%",
-    "uptimeMonth": "35.91%",
-    "uptimeYear": "74.52%",
-    "time": 439,
-    "timeDay": 1032,
-    "timeWeek": 689,
-    "timeMonth": 661,
+    "status": "down",
+    "uptime": "94.76%",
+    "uptimeDay": "81.94%",
+    "uptimeWeek": "52.11%",
+    "uptimeMonth": "36.24%",
+    "uptimeYear": "74.66%",
+    "time": 438,
+    "timeDay": 814,
+    "timeWeek": 711,
+    "timeMonth": 669,
     "timeYear": 427,
     "dailyMinutesDown": {
-      "2026-07-07": 715,
-      "2026-07-06": 13,
       "2026-07-08": 689,
+      "2026-07-07": 29,
       "2026-07-09": 695,
       "2026-07-10": 733,
       "2026-07-13": 696,
@@ -225,7 +224,8 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-12-02": 583,
-      "2026-12-04": 259
+      "2026-12-04": 259,
+      "2026-12-05": 1
     }
   },
   {
@@ -234,18 +234,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/ayi.academy.ico",
     "slug": "ayi-academy",
     "status": "down",
-    "uptime": "95.85%",
+    "uptime": "95.84%",
     "uptimeDay": "47.05%",
-    "uptimeWeek": "29.09%",
-    "uptimeMonth": "28.82%",
-    "uptimeYear": "83.17%",
+    "uptimeWeek": "28.74%",
+    "uptimeMonth": "28.45%",
+    "uptimeYear": "83.12%",
     "time": 1601,
     "timeDay": 602,
-    "timeWeek": 440,
-    "timeMonth": 478,
-    "timeYear": 1302,
+    "timeWeek": 477,
+    "timeMonth": 486,
+    "timeYear": 1267,
     "dailyMinutesDown": {
-      "2025-12-05": 58,
       "2025-12-10": 55,
       "2025-12-16": 29,
       "2026-01-02": 114,
@@ -339,8 +338,9 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-12-02": 583,
-      "2026-12-04": 690,
-      "2026-12-03": 819
+      "2026-12-04": 763,
+      "2026-12-03": 819,
+      "2026-12-05": 233
     }
   },
   {
@@ -357,7 +357,7 @@
     "time": 760,
     "timeDay": 797,
     "timeWeek": 842,
-    "timeMonth": 723,
+    "timeMonth": 728,
     "timeYear": 658,
     "dailyMinutesDown": {
       "2026-01-16": 29,
@@ -396,7 +396,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/inmuta.com.ico",
     "slug": "web-inmuta",
     "status": "down",
-    "uptime": "73.66%",
+    "uptime": "73.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -407,7 +407,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 1368,
+      "2026-12-05": 233,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -770,8 +771,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -780,7 +780,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/interconomy.biz.ico",
     "slug": "web-interconomy",
     "status": "down",
-    "uptime": "76.67%",
+    "uptime": "76.66%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -791,7 +791,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 1368,
+      "2026-12-05": 233,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -1154,8 +1155,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -1164,16 +1164,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/caosbi.ayi-asociados.com.ico",
     "slug": "caosbi",
     "status": "down",
-    "uptime": "94.27%",
+    "uptime": "94.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "72.92%",
+    "uptimeYear": "72.86%",
     "time": 1525,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1079,
+    "timeYear": 1080,
     "dailyMinutesDown": {
       "2025-12-09": 859,
       "2025-12-08": 1440,
@@ -1306,7 +1306,8 @@
       "2026-10-20": 1440,
       "2026-10-19": 1440,
       "2026-10-18": 321,
-      "2026-12-04": 1368,
+      "2026-12-05": 233,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
