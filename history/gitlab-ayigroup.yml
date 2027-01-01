@@ -1,7 +1,7 @@
 url: https://gitlab.ayi-asociados.com/
-status: up
-code: 200
-responseTime: 1321
-lastUpdated: 2027-01-01T10:23:31.449Z
+status: down
+code: 503
+responseTime: 401
+lastUpdated: 2027-01-01T23:40:33.803Z
 startTime: 2022-02-05T01:12:21.000Z
 generator: Upptime <https://github.com/upptime/upptime>
